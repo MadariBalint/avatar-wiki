@@ -1,5 +1,7 @@
 # Avatar Wiki
 
+> **Archived.** This is the original Vite/React version. The rebuilt site (Next.js + TypeScript) lives at https://github.com/MadariBalint/avatar-wiki-v2.
+
 A responsive, content-rich Avatar universe wiki built as a frontend portfolio project with React, Vite, Tailwind CSS, React Router, and Markdown-powered article pages.
 
 **Live demo:** https://avatar-wiki.vercel.app/
